@@ -1,0 +1,8 @@
+  # Base PHPStan configuration for the module
+  # This file is included by version-specific configs
+
+parameters:
+  ignoreErrors:
+    # The granularity and zone filters are stored as custom cookie keys, which Cookie handles through
+    # its magic __get() / __set() accessors: PHPStan only knows the keys declared with @property.
+    - '#Access to an undefined property Cookie::\$stats_(granularity|id_zone)\.#'
