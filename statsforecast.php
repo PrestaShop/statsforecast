@@ -34,9 +34,6 @@ class statsforecast extends Module
     private $t2 = 0;
     private $t3 = 0;
     private $t4 = 0;
-    private $t5 = 0;
-    private $t6 = 0;
-    private $t7 = 0;
     private $t8 = 0;
 
     public function __construct()
